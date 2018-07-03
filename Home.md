@@ -1,1 +1,11 @@
-Welcome to the SchoolBox wiki!
+# 기획 예시
+
+## 스펙
+
+## 기능
+
+## 이유
+
+## UI
+
+## Version
